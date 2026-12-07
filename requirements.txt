@@ -1,0 +1,22 @@
+# SOAE Acquisition System
+# Original development environment:
+# Raspberry Pi 4 (aarch64)
+# Debian GNU/Linux 11 (Bullseye)
+# Python 3.9.2
+# Linux kernel 6.1.21-v8+
+
+# Scientific computing and signal processing
+numpy==1.19.5
+scipy==1.6.0
+
+# Data visualization and graphical user interface
+matplotlib==3.3.4
+PyQt5==5.15.2
+
+# Audio acquisition and WAV file management
+sounddevice==0.5.2
+soundfile==0.13.1
+
+# Raspberry Pi hardware communication
+adafruit-blinka==8.62.0
+adafruit-circuitpython-si5351==1.4.8
